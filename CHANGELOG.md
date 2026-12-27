@@ -2,6 +2,13 @@
 
 All notable changes to **APKGate** (`com.takoyune.apkgate`, DEV: **TakoYune**) will be documented in this file.
 
+## [0.2.1] - 2026-12-27
+
+### Fixed
+- Fixed Android 16 (HyperOS) `UserService` bind timeout caused by upstream Shizuku 13.x `ServiceStarter` crashing inside `LoadedApk.makeApplicationInner()`. Added `ShizukuProcessInstaller` using `IShizukuService.newProcess()` with fixed `pm install-create/write/commit/abandon` commands and stdin APK streaming (no `LoadedApk` or hidden-API bypass required).
+- Replaced deprecated `Icons.Rounded.OpenInNew` with `Icons.AutoMirrored.Rounded.OpenInNew` in `ShizukuStatusCard.kt`.
+- Cleaned mangled em-dash comment in `IInstallerService.aidl` and added stable `.tag("apkgate_installer")` in `ShizukuUserServiceInstaller.kt`.
+
 ## [0.2.0] - 2026-12-27
 
 ### Added

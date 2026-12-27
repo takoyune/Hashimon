@@ -12,7 +12,7 @@ import com.takoyune.apkgate.data.apk.ApkValidationResult
 import com.takoyune.apkgate.data.apk.ApkValidator
 import com.takoyune.apkgate.data.installer.ApkInstallerGateway
 import com.takoyune.apkgate.data.installer.InstallResult
-import com.takoyune.apkgate.data.installer.ShizukuUserServiceInstaller
+import com.takoyune.apkgate.data.installer.ShizukuProcessInstaller
 import com.takoyune.apkgate.data.shizuku.ShizukuManager
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -233,7 +233,7 @@ class MainViewModelFactory(
             val savedStateHandle = extras.createSavedStateHandle()
             val shizukuManager = ShizukuManager(appContext)
             val apkValidator = ApkValidator(appContext)
-            val installerGateway = ShizukuUserServiceInstaller(appContext, apkValidator)
+            val installerGateway = ShizukuProcessInstaller(appContext, apkValidator)
             return MainViewModel(savedStateHandle, shizukuManager, apkValidator, installerGateway) as T
         }
         throw IllegalArgumentException("Unknown ViewModel class: ${modelClass.name}")
