@@ -23,7 +23,7 @@
 
 ## 2. Build From Scratch
 
-1. Open **Android Studio** → **Open** → `d:\code iwan\Hashimon (橋門)`.
+1. Open **Android Studio** → **Open** → the cloned repository folder (`Hashimon`).
 2. Confirm **Gradle JDK** is set to **17** in **Settings → Build, Execution, Deployment → Build Tools → Gradle**.
 3. Wait for **Gradle Sync** to finish.
 4. Run unit tests:

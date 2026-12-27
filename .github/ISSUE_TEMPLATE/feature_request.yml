@@ -1,0 +1,30 @@
+name: Feature request
+description: Suggest an improvement or new idea for Hashimon
+title: "[Feature]: "
+labels: [ "enhancement" ]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the user pain point or workflow you want to improve.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How should it work from a user's perspective?
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: security_check
+    attributes:
+      label: Security boundaries
+      options:
+        - label: This feature does not require INTERNET or broad storage permissions.
+          required: true
+        - label: This feature does not bypass Play Protect, OS verification, or user consent.
+          required: true

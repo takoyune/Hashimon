@@ -1,0 +1,72 @@
+name: Bug report
+description: Report a crash, Shizuku issue, or unexpected behavior in Hashimon
+title: "[Bug]: "
+labels: [ "bug" ]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug in **Hashimon (橋門)**! Please fill out the details below so we can reproduce it quickly.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: A clear summary of the bug and what you expected to happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Hashimon
+        2. Tap Select APK file
+        3. Tap Install
+        4. See error...
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Device & OEM ROM
+      placeholder: "e.g., Xiaomi 14T (HyperOS 3), Pixel 9 (Android 16), Galaxy S25 (One UI)"
+    validations:
+      required: true
+
+  - type: input
+    id: android_version
+    attributes:
+      label: Android version / API level
+      placeholder: "e.g., Android 16 (API 36)"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: shizuku_mode
+    attributes:
+      label: Shizuku mode
+      options:
+        - Wireless Debugging (UID 2000)
+        - USB ADB (UID 2000)
+        - Root (UID 0)
+        - Shizuku not running / not installed
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: Hashimon & Shizuku versions
+      placeholder: "e.g., Hashimon v0.3.0, Shizuku v13.6.x"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error details / logcat (optional)
+      description: Paste the expandable technical detail from Hashimon or relevant logcat lines. Remove any personal data first.
+      render: shell
