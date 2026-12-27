@@ -4,7 +4,7 @@ import android.os.ParcelFileDescriptor;
 
 /**
  * Minimal IPC contract between APKGate (app UID) and InstallerService (Shizuku shell UID).
- * Only accepts a read-only ParcelFileDescriptor and its expected byte length  Enever file paths
+ * Only accepts a read-only ParcelFileDescriptor and its expected byte length -- never file paths
  * or arbitrary shell commands.
  */
 interface IInstallerService {

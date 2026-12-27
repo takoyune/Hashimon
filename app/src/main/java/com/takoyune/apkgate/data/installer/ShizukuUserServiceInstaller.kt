@@ -38,6 +38,7 @@ class ShizukuUserServiceInstaller(
     )
         .daemon(false)
         .processNameSuffix("installer")
+        .tag("apkgate_installer")
         .version(SERVICE_VERSION)
 
     override suspend fun installApk(
