@@ -1,0 +1,25 @@
+# Changelog
+
+All notable changes to **APKGate** (`com.takoyune.apkgate`, DEV: **TakoYune**) will be documented in this file.
+
+## [0.2.0] - 2026-12-27
+
+### Added
+- Initialized Git repository on `main`.
+- Added [ApkFormatter.kt](app/src/main/java/com/takoyune/apkgate/data/apk/ApkFormatter.kt) with 4-character grouped SHA-256 checksum formatting and consistent byte-size formatting.
+- Added [ApkFormatterAndStateTest.kt](app/src/test/java/com/takoyune/apkgate/ApkFormatterAndStateTest.kt) covering SHA-256 grouping, byte formatting, `ShizukuState.Ready.modeLabel`, and `MainUiState.canPickApk`.
+- Added [PRIVACY_POLICY.md](PRIVACY_POLICY.md) and [DATA_SAFETY.md](DATA_SAFETY.md) signed by **TakoYune**.
+
+### Changed
+- Migrated permanent package name and `applicationId` from `com.apkgate.app` to **`com.takoyune.apkgate`**.
+- Upgraded `compileSdk` and `targetSdk` to **36 (Android 16)** for Google Play readiness.
+- Hardened release builds (`isDebuggable = false`, `isMinifyEnabled = true`, `isShrinkResources = true`, `Log.v/d/i` stripping in `proguard-rules.pro`, and `jniLibs.useLegacyPackaging = false` for 16 KB page-size alignment).
+- Redesigned UI with `unslop` + `ui-ux-pro-max` direction: calm graphite-slate palette, security-blue accent (`#0369A1`), emerald status dot only for verified/ready states, `dynamicColor` removed, 1dp hairline borders, 4dp spacing rhythm, grouped monospace SHA-256 fingerprint, accessibility semantics, and `APKGate · Built by TakoYune` footer.
+- Added `SavedStateHandle` persistence in `MainViewModel` for rotation and process-death resilience (preserves feedback and cleanly reports interrupted APK sessions).
+- Updated [SETUP.md](SETUP.md) with API 36 requirements, signed `.aab` / Play App Signing steps, and 16 KB alignment verification.
+
+## [0.1.0] - 2026-12-27
+
+### Added
+- Initial **APKGate** Android starter project combining Gradle 8.13 wrapper & Shizuku `UserService` IPC (`SafeApkInstaller.zip`) with `ApkValidator`, reactive `ShizukuManager`, Material 3 UI, and unit tests (`ShizuInstaller-Starter.zip`).
+- Added `SETUP.md`, `ARCHITECTURE.md`, `README.md`, and `CHANGELOG.md`.
