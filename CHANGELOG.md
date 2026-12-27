@@ -5,12 +5,13 @@ All notable changes to **Hashimon (橋門)** (`com.takoyune.hashimon`, DEV: **Ta
 ## [0.3.1] - 2026-12-27
 
 ### Added
+- Added `docs/hashimon-logo.svg` and real Android 16 screenshot (`docs/screenshots/hashimon-home.png`) to the repository README.
 - Open-source GitHub preparation: `LICENSE` (Apache 2.0, Copyright 2026 TakoYune), `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`.
 - GitHub Actions workflow (`.github/workflows/ci.yml`) running JDK 17 `testDebugUnitTest`, `lintDebug`, and `assembleDebug` with artifact upload.
 - Structured GitHub issue templates (`.github/ISSUE_TEMPLATE/bug_report.yml`, `feature_request.yml`) and `.github/pull_request_template.md`.
 
 ### Changed
-- Rewrote `README.md` for open-source contributors with badges, Mermaid architecture diagram, honest limits, and roadmap.
+- Upgraded `README.md` with clear product positioning (Problem → Idea → Comparison → Who It's For/Not For), centered SVG logo, live download/CI badges, real Android 16 screenshot, and clean developer docs.
 - Removed personal local path from `SETUP.md`.
 
 ## [0.3.0] - 2026-12-27

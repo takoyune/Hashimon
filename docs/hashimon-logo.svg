@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108" role="img" aria-label="Hashimon logo">
+  <rect width="108" height="108" rx="26" fill="#0F172A"/>
+  <!-- Top curved bridge lintel (Hashi / 橋) -->
+  <path fill="#38BDF8" d="M24,38 Q54,28 84,38 L82,45 Q54,36 26,45 Z"/>
+  <!-- Inner crossbar (Mon / 門) -->
+  <path fill="#0369A1" d="M31,49 L77,49 L77,54 L31,54 Z"/>
+  <!-- Gate pillars -->
+  <path fill="#0284C7" d="M37,43 L43,43 L43,76 L37,76 Z"/>
+  <path fill="#0284C7" d="M65,43 L71,43 L71,76 L65,76 Z"/>
+  <!-- Spanning bridge deck -->
+  <path fill="#38BDF8" d="M28,74 Q54,66 80,74 L78,79 Q54,72 30,79 Z"/>
+</svg>
