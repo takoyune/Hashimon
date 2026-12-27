@@ -3,7 +3,7 @@
 
     <!--
         Security-First Permission Policy:
-        - No INTERNET permission (APKGate operates 100% locally / offline).
+        - No INTERNET permission (Hashimon operates 100% locally / offline).
         - No READ_EXTERNAL_STORAGE or MANAGE_EXTERNAL_STORAGE
           (uses Android Storage Access Framework / ACTION_OPEN_DOCUMENT).
         - Only declares a targeted <queries> entry to detect Shizuku Manager.
@@ -15,18 +15,20 @@
     </queries>
 
     <application
-        android:name=".APKGateApp"
+        android:name=".HashimonApp"
         android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
         android:label="@string/app_name"
         android:supportsRtl="true"
-        android:theme="@style/Theme.APKGate">
+        android:theme="@style/Theme.Hashimon">
 
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:theme="@style/Theme.APKGate">
+            android:theme="@style/Theme.Hashimon">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -35,7 +37,7 @@
 
         <!--
             Required by Shizuku so the Shizuku Manager service can deliver
-            its binder and permission state to APKGate.
+            its binder and permission state to Hashimon.
         -->
         <provider
             android:name="rikka.shizuku.ShizukuProvider"

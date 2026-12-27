@@ -1,6 +1,16 @@
 # Changelog
 
-All notable changes to **APKGate** (`com.takoyune.apkgate`, DEV: **TakoYune**) will be documented in this file.
+All notable changes to **Hashimon (橋門)** (`com.takoyune.hashimon`, DEV: **TakoYune**) will be documented in this file.
+
+## [0.3.0] - 2026-12-27
+
+### Added
+- Custom geometric **Hashimon (橋門)** adaptive launcher icon (`ic_launcher_background`, `ic_launcher_foreground`, `ic_launcher_monochrome` for Android 13+ themed icons) and in-app vector mark (`ic_hashimon_mark.xml`).
+- Informational older-`targetSdk` notice inside `ApkConfirmDialog` (`targetSdk < 33`) explaining that Google Play Protect may ask for confirmation (zero bypass).
+
+### Changed
+- Renamed app, project, and permanent Android package ID from `APKGate` (`com.takoyune.apkgate`) to **`Hashimon` (`com.takoyune.hashimon`)** (`versionCode = 2`, `versionName = "0.3.0"`).
+- Polished `HomeScreen` with the Hashimon mark + muted `橋門` subtitle, a dedicated **Install a package** card wrapping the primary CTA, and a clean versioned footer (`Hashimon (橋門) · Built by TakoYune · v0.3.0`).
 
 ## [0.2.1] - 2026-12-27
 

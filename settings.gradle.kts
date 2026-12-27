@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "APKGate"
+rootProject.name = "Hashimon"
 include(":app")

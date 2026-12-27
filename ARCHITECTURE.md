@@ -1,4 +1,4 @@
-# APKGate Architecture
+# Hashimon (橋門) Architecture
 
 ## 1. End-to-End Workflow
 
@@ -43,14 +43,14 @@ User selects .apk (SAF ACTION_OPEN_DOCUMENT)
 ## 2. Key Design Decisions
 
 ### Why `UserService` + `ParcelFileDescriptor` instead of `HiddenApiBypass`?
-APKGate combines the strongest parts of both starter architectures:
+Hashimon (橋門) combines the strongest parts of both starter architectures:
 - Uses `Shizuku.bindUserService()` with a minimal AIDL contract (`IInstallerService.aidl`) instead of reflective `IPackageInstaller` wrapping.
 - Eliminates the need for `org.lsposed.hiddenapibypass` and private Android API reflection.
 - Prevents command/path injection completely by sending only a read-only `ParcelFileDescriptor` and byte size across the IPC boundary.
 - Retains strict input validation, SHA-256 anti-TOCTOU verification, `ApkInstallerGateway` abstraction, and a modern Material 3 UI.
 
 ### Zero Unnecessary Permissions
-- **No `INTERNET` permission** — APKGate works 100% offline.
+- **No `INTERNET` permission** — Hashimon (橋門) works 100% offline.
 - **No `READ_EXTERNAL_STORAGE` / `MANAGE_EXTERNAL_STORAGE`** — uses Android's Storage Access Framework (`OpenDocument`).
 - Only declares `moe.shizuku.manager.permission.API_V23` and a targeted `<queries>` entry for `moe.shizuku.privileged.api`.
 
@@ -59,9 +59,9 @@ APKGate combines the strongest parts of both starter architectures:
 ## 3. Folder & File Overview
 
 ```
-APKGate/
+Hashimon (橋門)/
 ├── build.gradle.kts                  # Root Gradle plugins
-├── settings.gradle.kts               # Project name ("APKGate") & repositories
+├── settings.gradle.kts               # Project name ("Hashimon (橋門)") & repositories
 ├── gradle.properties                 # JVM & AndroidX settings
 ├── gradlew / gradlew.bat             # Gradle wrapper executables
 ├── gradle/
@@ -77,13 +77,13 @@ APKGate/
     └── src/
         ├── main/
         │   ├── AndroidManifest.xml   # Activity, ShizukuProvider, minimal permissions
-        │   ├── aidl/com/takoyune/apkgate/data/installer/
+        │   ├── aidl/com/takoyune/hashimon/data/installer/
         │   │   └── IInstallerService.aidl        # Privileged IPC contract
         │   ├── res/
-        │   │   ├── values/           # strings.xml ("APKGate"), themes.xml
+        │   │   ├── values/           # strings.xml ("Hashimon (橋門)"), themes.xml
         │   │   └── xml/              # backup_rules.xml, data_extraction_rules.xml
-        │   └── java/com/takoyune/apkgate/
-        │       ├── APKGateApp.kt     # Startup cleanup of stale staged APKs
+        │   └── java/com/takoyune/hashimon/
+        │       ├── HashimonApp.kt     # Startup cleanup of stale staged APKs
         │       ├── MainActivity.kt   # Edge-to-edge host & SAF document picker
         │       ├── data/
         │       │   ├── shizuku/
@@ -108,7 +108,7 @@ APKGate/
         │               ├── HomeScreen.kt         # Main screen & feedback banners
         │               ├── ShizukuStatusCard.kt  # Live status dot & Shizuku actions
         │               └── ApkConfirmDialog.kt   # Explicit consent & grouped SHA-256 modal
-        └── test/java/com/takoyune/apkgate/
+        └── test/java/com/takoyune/hashimon/
             ├── ApkValidatorLogicTest.kt          # Unit tests for validation helpers
             ├── InstallResultMapperTest.kt        # Unit tests for pm output mapping
             └── ApkFormatterAndStateTest.kt       # Unit tests for formatter & UI/Shizuku state

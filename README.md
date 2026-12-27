@@ -1,6 +1,6 @@
-# APKGate
+# Hashimon (橋門)
 
-**Developer:** TakoYune · **Package:** `com.takoyune.apkgate` · **Target SDK:** API 36 (Android 16)
+**Developer:** TakoYune · **Package:** `com.takoyune.hashimon` · **Target SDK:** API 36 (Android 16)
 
 A clean, security-first Android starter app (Kotlin + Jetpack Compose + Material 3) for installing external `.apk` files through **Shizuku** (Wireless Debugging / ADB) without root access.
 

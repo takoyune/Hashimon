@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!--
+        Hashimon (橋門 — Bridge Gate) geometric mark
+        Centered cleanly inside the 66dp adaptive icon safe zone (21..87).
+    -->
+
+    <!-- Top curved bridge lintel (Hashi / 橋) -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M24,38 Q54,28 84,38 L82,45 Q54,36 26,45 Z" />
+
+    <!-- Secondary inner crossbar (Mon / 門) -->
+    <path
+        android:fillColor="#0369A1"
+        android:pathData="M31,49 L77,49 L77,54 L31,54 Z" />
+
+    <!-- Left gate pillar -->
+    <path
+        android:fillColor="#0284C7"
+        android:pathData="M37,43 L43,43 L43,76 L37,76 Z" />
+
+    <!-- Right gate pillar -->
+    <path
+        android:fillColor="#0284C7"
+        android:pathData="M65,43 L71,43 L71,76 L65,76 Z" />
+
+    <!-- Subtle spanning bridge deck beneath the gate -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M28,74 Q54,66 80,74 L78,79 Q54,72 30,79 Z" />
+</vector>

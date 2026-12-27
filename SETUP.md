@@ -1,7 +1,7 @@
-# APKGate Setup Guide
+# Hashimon (橋門) Setup Guide
 
 **Developer:** TakoYune  
-**Package Name:** `com.takoyune.apkgate`
+**Package Name:** `com.takoyune.hashimon`
 
 ## 1. Required Tools & Versions
 
@@ -23,7 +23,7 @@
 
 ## 2. Build From Scratch
 
-1. Open **Android Studio** → **Open** → `d:\code iwan\APKGate`.
+1. Open **Android Studio** → **Open** → `d:\code iwan\Hashimon (橋門)`.
 2. Confirm **Gradle JDK** is set to **17** in **Settings → Build, Execution, Deployment → Build Tools → Gradle**.
 3. Wait for **Gradle Sync** to finish.
 4. Run unit tests:
@@ -54,7 +54,7 @@ Release builds are configured with `isDebuggable = false`, `isMinifyEnabled = tr
 3. Connect to Wi-Fi and enable **Settings → System → Developer options → Wireless debugging**.
 4. Open **Shizuku → Pairing**, then select **Pair device with pairing code** in Wireless debugging.
 5. Enter the 6-digit code in the Shizuku notification, return to Shizuku, and tap **Start**.
-6. Launch **APKGate** and tap **Grant permission**.
+6. Launch **Hashimon (橋門)** and tap **Grant permission**.
 
 ### Android 8.0–10 Devices
 Run `adb tcpip 5555` once over USB, then run the start command shown inside Shizuku.
