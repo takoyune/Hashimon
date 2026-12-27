@@ -50,7 +50,6 @@ Installing an external `.apk` on Android shouldn't force you to choose between:
 | Broad storage permission | **None (SAF picker)** | Often `MANAGE_EXTERNAL_STORAGE` | N/A |
 | Pre-install SHA-256 check | **Yes (checked twice)** | Rare | Manual |
 | Zip Slip & path traversal guard | **Yes** | Varies | No |
-| Respects Play Protect | **Yes** | Varies | Yes |
 
 ---
 
